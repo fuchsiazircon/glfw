@@ -26,11 +26,13 @@ static_library("glfw") {
   ]
   sources = [
     "deps/getopt.c",
-    "deps/glad.c",
+    "deps/glad_vulkan.c",
     "src/context.c",
+    "src/egl_context.c",
     "src/init.c",
     "src/input.c",
     "src/monitor.c",
+    "src/osmesa_context.c",
     "src/vulkan.c",
     "src/window.c",
   ]
@@ -54,16 +56,15 @@ static_library("glfw") {
       "src/cocoa_time.c",
       "src/cocoa_window.m",
       "src/nsgl_context.m",
-      "src/posix_tls.c",
+      "src/posix_thread.c",
     ]
   } else if (is_linux) {
     defines += [ "_GLFW_X11" ]
     sources += [
-      "src/egl_context.c",
       "src/glx_context.c",
       "src/linux_joystick.c",
+      "src/posix_thread.c",
       "src/posix_time.c",
-      "src/posix_tls.c",
       "src/x11_init.c",
       "src/x11_monitor.c",
       "src/x11_window.c",
