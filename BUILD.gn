@@ -16,6 +16,7 @@ config("glfw_config") {
   cflags += [
     "-Wno-int-conversion",
     "-Wno-implicit-function-declaration",
+    "-Wno-missing-field-initializers",
     "-Wno-sign-compare",
   ]
 }
@@ -41,7 +42,7 @@ static_library("glfw") {
       "_GLFW_COCOA",
       "_GLFW_USE_RETINA",
     ]
-    libs = [
+    frameworks = [
       "Cocoa.framework",
       "CoreFoundation.framework",
       "CoreGraphics.framework",
@@ -70,6 +71,13 @@ static_library("glfw") {
       "src/x11_window.c",
       "src/xkb_unicode.c",
     ]
+    libs = [
+      "X11",
+      "Xinerama",
+      "Xcursor",
+      "Xrandr",
+    ]
   }
   public_configs = [ ":glfw_config" ]
+  configs += [ "//build/config:Wno-conversion" ]
 }
