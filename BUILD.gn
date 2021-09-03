@@ -14,10 +14,11 @@ config("glfw_config") {
 
   # add flags to avoid compiler warnings
   cflags += [
-    "-Wno-int-conversion",
     "-Wno-implicit-function-declaration",
+    "-Wno-int-conversion",
     "-Wno-missing-field-initializers",
     "-Wno-sign-compare",
+    "-Wno-write-strings",
   ]
 }
 static_library("glfw") {
