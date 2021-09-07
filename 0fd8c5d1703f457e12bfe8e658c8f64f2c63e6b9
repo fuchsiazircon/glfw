@@ -50,6 +50,24 @@
       "message": "I apparently can\u0027t post a comment to this?",
       "revId": "0fd8c5d1703f457e12bfe8e658c8f64f2c63e6b9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a8327789_78e76def",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2021-09-07T20:31:38Z",
+      "side": 1,
+      "message": "Oops, resolved.",
+      "parentUuid": "5f77f83a_be48ffe3",
+      "revId": "0fd8c5d1703f457e12bfe8e658c8f64f2c63e6b9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
